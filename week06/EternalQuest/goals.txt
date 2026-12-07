@@ -1,0 +1,4 @@
+1000
+SimpleGoal|running|running every morning|50|True
+EternalGoal|dancing|dancing exercise|100
+ChecklistGoal|reading|read a book|150|3|500|3
